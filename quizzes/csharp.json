@@ -1,0 +1,116 @@
+{
+  "title": "C# Fundamentals",
+  "topic": "Course",
+  "questions": [
+    {
+      "text": "Which keyword declares a value that can never change?",
+      "options": [
+        "var",
+        "const",
+        "new",
+        "void"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "Which type stores whole numbers?",
+      "options": [
+        "string",
+        "bool",
+        "int",
+        "double"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "What does Console.WriteLine(7 / 2); print?",
+      "options": [
+        "3.5",
+        "3",
+        "4",
+        "3.0"
+      ],
+      "correct": 1,
+      "time": 25
+    },
+    {
+      "text": "Which of these is NOT a loop in C#?",
+      "options": [
+        "for",
+        "while",
+        "foreach",
+        "repeat"
+      ],
+      "correct": 3,
+      "time": 20
+    },
+    {
+      "text": "What is the name of the entry-point method of a C# console program?",
+      "options": [
+        "Main",
+        "Start",
+        "Run",
+        "Init"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "Which line uses string interpolation correctly?",
+      "options": [
+        "\"Hi \" & name",
+        "'Hi {name}'",
+        "$\"Hi {name}\"",
+        "Hi(name)"
+      ],
+      "correct": 2,
+      "time": 20
+    },
+    {
+      "text": "How do you make class Dog inherit from class Animal?",
+      "options": [
+        "class Dog extends Animal",
+        "class Dog : Animal",
+        "class Dog inherits Animal",
+        "class Dog -> Animal"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "Which collection stores key/value pairs?",
+      "options": [
+        "List<T>",
+        "Queue<T>",
+        "HashSet<T>",
+        "Dictionary<TKey, TValue>"
+      ],
+      "correct": 3,
+      "time": 20
+    },
+    {
+      "text": "Which access modifier makes a member visible only inside its own class?",
+      "options": [
+        "public",
+        "internal",
+        "private",
+        "protected"
+      ],
+      "correct": 2,
+      "time": 20
+    },
+    {
+      "text": "Which keyword creates a new object instance?",
+      "options": [
+        "new",
+        "make",
+        "create",
+        "alloc"
+      ],
+      "correct": 0,
+      "time": 15
+    }
+  ]
+}

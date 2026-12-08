@@ -1,0 +1,116 @@
+{
+  "title": "Gaming & Internet",
+  "topic": "Entertainment",
+  "questions": [
+    {
+      "text": "Microsoft bought Mojang in 2014. Which game made the studio famous?",
+      "options": [
+        "Minecraft",
+        "Roblox",
+        "Terraria",
+        "Among Us"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "In The Legend of Zelda, what is the name of the hero you play?",
+      "options": [
+        "Zelda",
+        "Link",
+        "Ganon",
+        "Epona"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which company developed Fortnite?",
+      "options": [
+        "Valve",
+        "Riot Games",
+        "Epic Games",
+        "EA"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "What does 'GG' mean in gaming?",
+      "options": [
+        "Get going",
+        "Good game",
+        "Great goal",
+        "Go gamer"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which 2016 mobile game had millions of people walking around outdoors to catch creatures?",
+      "options": [
+        "Ingress",
+        "Clash Royale",
+        "Pokémon GO",
+        "Candy Crush"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "In Among Us, what is the secret killer called?",
+      "options": [
+        "Spy",
+        "Traitor",
+        "Impostor",
+        "Saboteur"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "What type is Pikachu?",
+      "options": [
+        "Fire",
+        "Electric",
+        "Water",
+        "Normal"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which company owns TikTok?",
+      "options": [
+        "Meta",
+        "Google",
+        "ByteDance",
+        "Tencent"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "'The International' is the world championship for which esport?",
+      "options": [
+        "League of Legends",
+        "Dota 2",
+        "Counter-Strike",
+        "Valorant"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "What does 'NPC' stand for?",
+      "options": [
+        "Non-player character",
+        "New player code",
+        "Network program control",
+        "Normal player class"
+      ],
+      "correct": 0,
+      "time": 15
+    }
+  ]
+}

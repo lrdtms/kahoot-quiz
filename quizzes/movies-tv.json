@@ -1,0 +1,94 @@
+{
+  "title": "Movies & TV",
+  "topic": "Entertainment",
+  "questions": [
+    {
+      "text": "Which film is the highest-grossing of all time (unadjusted)?",
+      "options": [
+        "Avengers: Endgame",
+        "Avatar",
+        "Titanic",
+        "Star Wars: The Force Awakens"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "Who plays Captain Jack Sparrow in Pirates of the Caribbean?",
+      "options": [
+        "Orlando Bloom",
+        "Brad Pitt",
+        "Johnny Depp",
+        "Tom Hardy"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "The hit series Squid Game comes from which country?",
+      "options": [
+        "Japan",
+        "China",
+        "Thailand",
+        "South Korea"
+      ],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "Stranger Things is set in which fictional town?",
+      "options": [
+        "Hawkins",
+        "Derry",
+        "Riverdale",
+        "Sunnydale"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "Who directed Oppenheimer (2023)?",
+      "options": [
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Martin Scorsese",
+        "Greta Gerwig"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which house in Game of Thrones has a direwolf as its sigil?",
+      "options": [
+        "Lannister",
+        "Targaryen",
+        "Stark",
+        "Baratheon"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Who played Barbie in the 2023 Barbie movie?",
+      "options": [
+        "Margot Robbie",
+        "Emma Stone",
+        "Florence Pugh",
+        "Anne Hathaway"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "Which 1999 film features the line 'There is no spoon'?",
+      "options": [
+        "Dark City",
+        "The Matrix",
+        "Equilibrium",
+        "eXistenZ"
+      ],
+      "correct": 1,
+      "time": 15
+    }
+  ]
+}

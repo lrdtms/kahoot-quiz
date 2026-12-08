@@ -1,0 +1,116 @@
+{
+  "title": "Global Music",
+  "topic": "Entertainment",
+  "questions": [
+    {
+      "text": "Who sang 'Shape of You'?",
+      "options": [
+        "Ed Sheeran",
+        "Sam Smith",
+        "Shawn Mendes",
+        "Harry Styles"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "Who is the artist behind 'Blinding Lights'?",
+      "options": [
+        "Dua Lipa",
+        "The Weeknd",
+        "Drake",
+        "Post Malone"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which artist released the album Renaissance in 2022?",
+      "options": [
+        "Rihanna",
+        "Lizzo",
+        "Beyoncé",
+        "SZA"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Who sang 'Rolling in the Deep'?",
+      "options": [
+        "Amy Winehouse",
+        "Lorde",
+        "Duffy",
+        "Adele"
+      ],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "Which rapper released the 2021 album 'Certified Lover Boy'?",
+      "options": [
+        "Kendrick Lamar",
+        "Travis Scott",
+        "Drake",
+        "J. Cole"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which Lil Nas X song broke Billboard Hot 100 records in 2019?",
+      "options": [
+        "Montero",
+        "Panini",
+        "Industry Baby",
+        "Old Town Road"
+      ],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "Mark Ronson's 'Uptown Funk' features which singer?",
+      "options": [
+        "Pharrell",
+        "Bruno Mars",
+        "Justin Timberlake",
+        "Usher"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Billie Eilish writes and produces with which family member?",
+      "options": [
+        "FINNEAS (her brother)",
+        "Her father",
+        "Her cousin",
+        "Her sister"
+      ],
+      "correct": 0,
+      "time": 20
+    },
+    {
+      "text": "Which K-pop group released 'Dynamite' in 2020?",
+      "options": [
+        "BLACKPINK",
+        "Stray Kids",
+        "BTS",
+        "TWICE"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which country is Rihanna from?",
+      "options": [
+        "Jamaica",
+        "Barbados",
+        "Trinidad and Tobago",
+        "United States"
+      ],
+      "correct": 1,
+      "time": 15
+    }
+  ]
+}

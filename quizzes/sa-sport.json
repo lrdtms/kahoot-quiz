@@ -1,0 +1,94 @@
+{
+  "title": "SA Sport",
+  "topic": "South Africa",
+  "questions": [
+    {
+      "text": "Who did the Springboks beat in the 2023 Rugby World Cup final?",
+      "options": [
+        "England",
+        "New Zealand",
+        "France",
+        "Australia"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "How many Rugby World Cups have the Springboks won (up to 2023)?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Who captained the Springboks to the 2019 and 2023 titles?",
+      "options": [
+        "Faf de Klerk",
+        "Eben Etzebeth",
+        "Handré Pollard",
+        "Siya Kolisi"
+      ],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "In which year did Bafana Bafana win the Africa Cup of Nations?",
+      "options": [
+        "1996",
+        "2002",
+        "2010",
+        "They never have"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "Which Johannesburg stadium hosted the 2010 FIFA World Cup final?",
+      "options": [
+        "Loftus Versfeld",
+        "Soccer City (FNB Stadium)",
+        "Moses Mabhida",
+        "Ellis Park"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "Caster Semenya is a double Olympic champion in which event?",
+      "options": [
+        "400m",
+        "1500m",
+        "800m",
+        "5000m"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which PSL club is nicknamed 'The Brazilians'?",
+      "options": [
+        "Kaizer Chiefs",
+        "Orlando Pirates",
+        "Mamelodi Sundowns",
+        "SuperSport United"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Wayde van Niekerk broke the 400m world record at which Olympic Games?",
+      "options": [
+        "London 2012",
+        "Rio 2016",
+        "Tokyo 2020",
+        "Beijing 2008"
+      ],
+      "correct": 1,
+      "time": 20
+    }
+  ]
+}

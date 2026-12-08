@@ -1,0 +1,116 @@
+{
+  "title": "Tech & AI",
+  "topic": "Technology",
+  "questions": [
+    {
+      "text": "Which company created ChatGPT?",
+      "options": [
+        "Google",
+        "Meta",
+        "OpenAI",
+        "Microsoft"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "What does 'GPT' stand for?",
+      "options": [
+        "General Purpose Technology",
+        "Generative Pre-trained Transformer",
+        "Global Processing Tool",
+        "Graphical Program Template"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "What is 'phishing'?",
+      "options": [
+        "Fake messages that trick you into giving up personal info",
+        "A way to speed up Wi-Fi",
+        "A kind of data backup",
+        "A type of video game"
+      ],
+      "correct": 0,
+      "time": 20
+    },
+    {
+      "text": "What does two-factor authentication (2FA) add to your login?",
+      "options": [
+        "A second password manager",
+        "Double the storage",
+        "Two screens",
+        "A second proof of identity beyond your password"
+      ],
+      "correct": 3,
+      "time": 20
+    },
+    {
+      "text": "What does 'VPN' stand for?",
+      "options": [
+        "Very Protected Node",
+        "Verified Public Network",
+        "Virtual Private Network",
+        "Visual Processing Network"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which company develops the Android operating system?",
+      "options": [
+        "Apple",
+        "Google",
+        "Samsung",
+        "Huawei"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Which of these is an AI image generation tool?",
+      "options": [
+        "Excel",
+        "Zoom",
+        "Dropbox",
+        "Midjourney"
+      ],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "What does 'CPU' stand for?",
+      "options": [
+        "Computer Personal Unit",
+        "Central Processing Unit",
+        "Core Program Utility",
+        "Central Power Unit"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "What does the padlock next to a website address (HTTPS) mean?",
+      "options": [
+        "The site is guaranteed trustworthy",
+        "The connection is encrypted",
+        "The site is government approved",
+        "The site has no ads"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "In AI, what is a 'hallucination'?",
+      "options": [
+        "The AI crashing",
+        "The AI training faster",
+        "A confident answer that is actually false",
+        "A sleep mode"
+      ],
+      "correct": 2,
+      "time": 20
+    }
+  ]
+}
