@@ -88,8 +88,14 @@
     joinUrl.search = "?code=" + S.code;
     $("#l-url").textContent = joinUrl.host + joinUrl.pathname.replace(/\/[^/]*$/, "/");
     const qr = $("#qr"); qr.innerHTML = "";
-    const canvas = document.createElement("canvas"); qr.appendChild(canvas);
-    QRCode.toCanvas(canvas, joinUrl.href, { width: 440, margin: 1 });
+    try {
+      const code = qrcode(0, "M"); // type 0 = auto-size
+      code.addData(joinUrl.href);
+      code.make();
+      const img = document.createElement("img");
+      img.alt = "QR code to join"; img.src = code.createDataURL(8, 2);
+      qr.appendChild(img);
+    } catch (e) { qr.textContent = "QR unavailable. Use the code."; }
     updatePlayers();
   }
   function updatePlayers() {

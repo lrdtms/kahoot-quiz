@@ -47,7 +47,7 @@ button.ghost { background: transparent; box-shadow: none; border: 2px solid #fff
 .code { font-size: clamp(3rem, 10vw, 6rem); font-weight: 900; letter-spacing: .15em; background: #fff; color: var(--ink); padding: 4px 28px; border-radius: 12px; }
 .join-row { display: flex; gap: 28px; align-items: center; justify-content: center; flex-wrap: wrap; }
 #qr { background: #fff; padding: 10px; border-radius: 12px; }
-#qr canvas { display: block; width: 220px !important; height: 220px !important; }
+#qr img { display: block; width: 220px; height: 220px; image-rendering: pixelated; }
 .players { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 900px; }
 .chip { background: #ffffff26; padding: 6px 14px; border-radius: 999px; font-weight: 700; }
 
