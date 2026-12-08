@@ -1,0 +1,11 @@
+{
+  "title": "General Knowledge Warm-up",
+  "topic": "General",
+  "questions": [
+    { "text": "What is the capital of Australia?", "options": ["Sydney", "Canberra", "Melbourne", "Perth"], "correct": 1, "time": 20 },
+    { "text": "How many continents are there?", "options": ["5", "6", "7", "8"], "correct": 2, "time": 15 },
+    { "text": "Which planet is known as the Red Planet?", "options": ["Venus", "Jupiter", "Mars", "Mercury"], "correct": 2, "time": 15 },
+    { "text": "The Great Wall is in which country?", "options": ["China", "India", "Japan", "Egypt"], "correct": 0, "time": 15 },
+    { "text": "Which is the largest ocean?", "options": ["Atlantic", "Indian", "Arctic", "Pacific"], "correct": 3, "time": 20 }
+  ]
+}

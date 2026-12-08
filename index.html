@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the quiz</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="banner" class="banner" hidden></div>
+
+<section class="screen" id="s-join">
+  <h1>Join the game</h1>
+  <form class="card" id="join-form">
+    <div id="join-error" class="error" hidden></div>
+    <input id="code" inputmode="numeric" maxlength="6" placeholder="Game code" autocomplete="off" required>
+    <input id="nick" maxlength="20" placeholder="Nickname" autocomplete="off" required>
+    <button class="big" type="submit">Enter</button>
+  </form>
+</section>
+
+<section class="screen" id="s-wait" hidden>
+  <h1 id="wait-title">You're in!</h1>
+  <p class="muted" id="wait-sub">Waiting for the host to start…</p>
+  <div class="chip pulse" id="wait-name"></div>
+</section>
+
+<section class="screen" id="s-question" hidden>
+  <div class="meta"><span id="q-progress"></span><span class="timer" id="q-timer">0</span></div>
+  <div class="bar"><i id="q-bar" style="width:100%"></i></div>
+  <h2 id="q-text"></h2>
+  <div class="answers" id="q-answers"></div>
+</section>
+
+<section class="screen" id="s-locked" hidden>
+  <h1>Answer locked in</h1>
+  <p class="muted">Waiting for everyone else…</p>
+  <div class="chip" id="locked-choice"></div>
+</section>
+
+<section class="screen" id="s-reveal" hidden>
+  <div class="verdict" id="r-verdict"></div>
+  <p id="r-points"></p>
+  <div class="board"><div class="row"><span>Rank</span><span id="r-rank"></span></div>
+  <div class="row"><span>Score</span><span id="r-score"></span></div></div>
+  <p class="muted" id="r-next">Look at the host screen…</p>
+</section>
+
+<section class="screen" id="s-final" hidden>
+  <h1 id="f-title">Game over</h1>
+  <div class="board"><div class="row"><span>Final rank</span><span id="f-rank"></span></div>
+  <div class="row"><span>Score</span><span id="f-score"></span></div></div>
+  <button class="ghost" onclick="location.href=location.pathname">Play again</button>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/player.js"></script>
+</body>
+</html>

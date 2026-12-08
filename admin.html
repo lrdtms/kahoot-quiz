@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Host a quiz</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="banner" class="banner" hidden></div>
+
+<section class="screen" id="s-gate">
+  <h1>Host login</h1>
+  <form class="card" id="gate-form">
+    <div id="gate-error" class="error" hidden>Wrong passcode.</div>
+    <input id="pass" type="password" placeholder="Passcode" autocomplete="off">
+    <button class="big" type="submit">Continue</button>
+  </form>
+</section>
+
+<section class="screen" id="s-pick" hidden>
+  <h1>Pick a quiz</h1>
+  <div class="card">
+    <div id="pick-error" class="error" hidden></div>
+    <select id="quiz-select"></select>
+    <p id="quiz-desc" class="muted" style="color:#555;margin-bottom:12px"></p>
+    <button class="big" id="create-btn">Create game</button>
+  </div>
+</section>
+
+<section class="screen" id="s-lobby" hidden>
+  <h2 id="l-title"></h2>
+  <div class="join-row">
+    <div id="qr"></div>
+    <div>
+      <p class="muted">Join at <b id="l-url"></b></p>
+      <p class="muted">Game code</p>
+      <div class="code" id="l-code"></div>
+    </div>
+  </div>
+  <p><b id="l-count">0</b> players joined</p>
+  <div class="players" id="l-players"></div>
+  <div>
+    <button id="start-btn" disabled>Start game</button>
+    <button class="ghost" id="end-btn-1">Cancel</button>
+  </div>
+</section>
+
+<section class="screen" id="s-question" hidden>
+  <div class="meta"><span id="q-progress"></span><span class="timer" id="q-timer">0</span><span id="q-answered"></span></div>
+  <div class="bar"><i id="q-bar" style="width:100%"></i></div>
+  <h2 class="qtext" id="q-text"></h2>
+  <div class="answers" id="q-options"></div>
+  <button class="ghost" id="skip-btn">Skip timer</button>
+</section>
+
+<section class="screen" id="s-reveal" hidden>
+  <h2 class="qtext" id="r-text"></h2>
+  <div class="answers" id="r-options"></div>
+  <div class="board" id="r-board"></div>
+  <button id="next-btn">Next</button>
+</section>
+
+<section class="screen" id="s-final" hidden>
+  <h1>🏆 Final results</h1>
+  <div class="podium" id="f-podium"></div>
+  <div class="board" id="f-rest"></div>
+  <button id="again-btn">New game</button>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/host.js"></script>
+</body>
+</html>

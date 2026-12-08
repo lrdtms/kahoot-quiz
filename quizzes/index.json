@@ -1,0 +1,4 @@
+[
+  { "file": "general-knowledge.json", "topic": "General", "title": "General Knowledge Warm-up", "description": "5 quick questions, 20 seconds each." },
+  { "file": "science-basics.json", "topic": "Science", "title": "Science Basics", "description": "5 questions on space, biology and chemistry." }
+]
