@@ -1,0 +1,94 @@
+{
+  "title": "Mzansi Celebrities",
+  "topic": "South Africa",
+  "questions": [
+    {
+      "text": "Which US late-night show did Trevor Noah host from 2015 to 2022?",
+      "options": [
+        "The Tonight Show",
+        "The Late Show",
+        "The Daily Show",
+        "Last Week Tonight"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Tyla won the first Grammy for Best African Music Performance in 2024 with which song?",
+      "options": [
+        "Truth or Dare",
+        "Water",
+        "Jump",
+        "On and On"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Rapper Nasty C comes from which South African city?",
+      "options": [
+        "Soweto",
+        "Cape Town",
+        "Durban",
+        "Pretoria"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Charlize Theron won her Best Actress Oscar for which film?",
+      "options": [
+        "Atomic Blonde",
+        "Mad Max: Fury Road",
+        "Young Adult",
+        "Monster"
+      ],
+      "correct": 3,
+      "time": 20
+    },
+    {
+      "text": "In which South African city was Elon Musk born?",
+      "options": [
+        "Johannesburg",
+        "Pretoria",
+        "Durban",
+        "Bloemfontein"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Zozibini Tunzi won Miss Universe 2019. Which province is she from?",
+      "options": [
+        "Gauteng",
+        "Limpopo",
+        "Eastern Cape",
+        "Western Cape"
+      ],
+      "correct": 2,
+      "time": 20
+    },
+    {
+      "text": "Kabza De Small and ___ are known together as the Scorpion Kings.",
+      "options": [
+        "DJ Maphorisa",
+        "Focalistic",
+        "Major League DJz",
+        "Uncle Waffles"
+      ],
+      "correct": 0,
+      "time": 20
+    },
+    {
+      "text": "Which Master KG song (feat. Nomcebo Zikode) sparked a worldwide dance challenge in 2020?",
+      "options": [
+        "Tanzania",
+        "Water",
+        "Jerusalema",
+        "Mnike"
+      ],
+      "correct": 2,
+      "time": 15
+    }
+  ]
+}

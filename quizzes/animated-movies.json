@@ -1,0 +1,116 @@
+{
+  "title": "Animated Movies",
+  "topic": "Entertainment",
+  "questions": [
+    {
+      "text": "What was Disney's first full-length animated feature film (1937)?",
+      "options": [
+        "Snow White and the Seven Dwarfs",
+        "Cinderella",
+        "Bambi",
+        "Pinocchio"
+      ],
+      "correct": 0,
+      "time": 20
+    },
+    {
+      "text": "Which was Pixar's first feature-length film?",
+      "options": [
+        "A Bug's Life",
+        "Finding Nemo",
+        "Toy Story",
+        "Monsters, Inc."
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Spirited Away was made by which studio?",
+      "options": [
+        "DreamWorks",
+        "Studio Ghibli",
+        "Illumination",
+        "Blue Sky"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "In Shrek, what is the name of the kingdom ruled by Lord Farquaad?",
+      "options": [
+        "Far Far Away",
+        "Duloc",
+        "Camelot",
+        "Dulac"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Dory's famous advice in Finding Nemo is...",
+      "options": [
+        "Just keep swimming",
+        "Never look back",
+        "Follow the current",
+        "Stay together"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "Which character sings 'Let It Go' in Frozen?",
+      "options": [
+        "Anna",
+        "Elsa",
+        "Olaf",
+        "Moana"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "Who voiced the Genie in Disney's 1992 Aladdin?",
+      "options": [
+        "Eddie Murphy",
+        "Jim Carrey",
+        "Robin Williams",
+        "Mike Myers"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "Which of these is NOT one of the five emotions in the first Inside Out?",
+      "options": [
+        "Joy",
+        "Sadness",
+        "Anger",
+        "Anxiety"
+      ],
+      "correct": 3,
+      "time": 20
+    },
+    {
+      "text": "Who is the Spider-Man in Spider-Man: Into the Spider-Verse (2018)?",
+      "options": [
+        "Peter Parker",
+        "Miles Morales",
+        "Gwen Stacy",
+        "Miguel O'Hara"
+      ],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "text": "Pixar's Coco is inspired by which celebration?",
+      "options": [
+        "Carnival",
+        "Día de los Muertos",
+        "Diwali",
+        "Halloween"
+      ],
+      "correct": 1,
+      "time": 15
+    }
+  ]
+}

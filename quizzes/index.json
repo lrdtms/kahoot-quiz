@@ -1,3 +1,12 @@
 [
-  { "file": "general-knowledge.json", "topic": "General", "title": "General Knowledge Warm-up", "description": "5 quick questions, 20 seconds each." }
+  {"file":"general-knowledge.json","topic":"General","title":"General Knowledge Warm-up","description":"5 quick questions, 20 seconds each."},
+  {"file":"mzansi-celebrities.json","topic":"South Africa","title":"Mzansi Celebrities","description":"8 questions."},
+  {"file":"sa-sport.json","topic":"South Africa","title":"SA Sport","description":"8 questions."},
+  {"file":"sa-slang.json","topic":"South Africa","title":"SA Slang","description":"10 questions."},
+  {"file":"movies-tv.json","topic":"Entertainment","title":"Movies & TV","description":"8 questions."},
+  {"file":"animated-movies.json","topic":"Entertainment","title":"Animated Movies","description":"10 questions."},
+  {"file":"global-music.json","topic":"Entertainment","title":"Global Music","description":"10 questions."},
+  {"file":"gaming-internet.json","topic":"Entertainment","title":"Gaming & Internet","description":"10 questions."},
+  {"file":"tech-ai.json","topic":"Technology","title":"Tech & AI","description":"10 questions."},
+  {"file":"csharp.json","topic":"Course","title":"C# Fundamentals","description":"10 questions."}
 ]

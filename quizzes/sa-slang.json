@@ -1,0 +1,116 @@
+{
+  "title": "SA Slang",
+  "topic": "South Africa",
+  "questions": [
+    {
+      "text": "What does 'lekker' mean?",
+      "options": [
+        "Dirty",
+        "Nice / great",
+        "Slow",
+        "Angry"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "What does 'now-now' mean?",
+      "options": [
+        "Right this second",
+        "Never",
+        "In a little while",
+        "Yesterday"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "'Eish!' is most often used to express...",
+      "options": [
+        "Surprise, frustration or sympathy",
+        "Hunger",
+        "A greeting",
+        "Agreement"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "What is a 'braai'?",
+      "options": [
+        "A type of bread",
+        "A barbecue",
+        "A taxi rank",
+        "A dance"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "'Howzit' is a way of saying...",
+      "options": [
+        "Goodbye",
+        "Thank you",
+        "Hello / how are you",
+        "I'm sorry"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "In South Africa, what is a 'robot'?",
+      "options": [
+        "A traffic light",
+        "A security guard",
+        "A taxi",
+        "A vending machine"
+      ],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "text": "What is a 'bakkie'?",
+      "options": [
+        "A small cake",
+        "A pickup truck",
+        "A backpack",
+        "A bicycle"
+      ],
+      "correct": 1,
+      "time": 15
+    },
+    {
+      "text": "'Jol' means...",
+      "options": [
+        "A fight",
+        "A job",
+        "A party / good time",
+        "A joke"
+      ],
+      "correct": 2,
+      "time": 15
+    },
+    {
+      "text": "What does 'yebo' mean in isiZulu?",
+      "options": [
+        "No",
+        "Maybe",
+        "Wait",
+        "Yes"
+      ],
+      "correct": 3,
+      "time": 15
+    },
+    {
+      "text": "'Sharp sharp' can be used to mean...",
+      "options": [
+        "Be careful",
+        "Cool / okay / see you",
+        "Very painful",
+        "Hurry up"
+      ],
+      "correct": 1,
+      "time": 15
+    }
+  ]
+}
